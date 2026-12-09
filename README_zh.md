@@ -1,4 +1,4 @@
-# CrossDomainAdjust：跨域特征转换与部分校正
+# Cohortune：跨域特征转换与部分校正
 
 **版本 2.1.0。** [English](README.md) · [中文完整使用手册](inst/doc/USER_GUIDE_zh.md) ·
 [英文完整使用手册](inst/doc/USER_GUIDE.md) · [15 个可运行案例](inst/examples)
@@ -22,9 +22,9 @@
 
 ```r
 install.packages("remotes")
-remotes::install_github("weikaixi/CrossDomainAdjust", upgrade = "never")
-library(CrossDomainAdjust)
-packageVersion("CrossDomainAdjust")
+remotes::install_github("weikaixi/Cohortune", upgrade = "never")
+library(Cohortune)
+packageVersion("Cohortune")
 ```
 
 ## 最小完整案例
@@ -61,9 +61,9 @@ lambda_diagnostics(fit, d$train$x, d$train$domain)$summary
 15. 真实胶质瘤：TCGA LGG/GBM → GSE43378。
 
 ```r
-source(system.file("examples", "14_real_lung_survival.R", package="CrossDomainAdjust"))
-source(system.file("examples", "15_real_glioma_survival.R", package="CrossDomainAdjust"))
-source(system.file("examples", "run_all.R", package="CrossDomainAdjust"))
+source(system.file("examples", "14_real_lung_survival.R", package="Cohortune"))
+source(system.file("examples", "15_real_glioma_survival.R", package="Cohortune"))
+source(system.file("examples", "run_all.R", package="Cohortune"))
 ```
 
 前 13 个使用模拟教学数据；后 2 个使用随包提供的公开来源、经过处理的 60 基因数据。

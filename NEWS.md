@@ -1,4 +1,10 @@
-# CrossDomainAdjust 2.1.0
+# Package name change
+
+The package is now named Cohortune. Install and
+load it with the new name. The exported functions, fitted object classes and
+transformation calculations are unchanged. Existing frozen objects remain usable.
+
+# Cohortune 2.1.0
 
 - Added four study-aligned presets through `fit_domain_method()`.
 - Added fixed-axis PCA and full-feature lambda diagnostics without mutating a fitted object.
@@ -10,7 +16,7 @@
 - Preserved the transformation behavior of frozen 2.0.1 models and their previously
   frozen analyses.
 
-# CrossDomainAdjust 2.0.1
+# Cohortune 2.0.1
 
 - Added optional training-fitted feature standardization for rank and pair representations.
 - Added frozen raw, rank, pair, center, projection and advanced hybrid pipelines.

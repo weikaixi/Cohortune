@@ -1,4 +1,4 @@
-# CrossDomainAdjust 2.1.0 中文完整使用手册
+# Cohortune 2.1.0 中文完整使用手册
 
 ## 1. 这个包解决什么问题
 
@@ -17,20 +17,20 @@
 
 ```r
 install.packages("remotes")
-remotes::install_github("weikaixi/CrossDomainAdjust", upgrade="never")
-library(CrossDomainAdjust)
-packageVersion("CrossDomainAdjust")
-help(package="CrossDomainAdjust")
+remotes::install_github("weikaixi/Cohortune", upgrade="never")
+library(Cohortune)
+packageVersion("Cohortune")
+help(package="Cohortune")
 ?fit_domain_method
 ?tune_cross_domain
 ```
 
 R 版本至少 4.1.0。核心只依赖 R 自带的 stats、utils，不需要为本包编译 C/C++。
 生存案例使用 survival，通常随 R 一起安装；缺少时运行 `install.packages("survival")`。
-本地源码安装：`install.packages("CrossDomainAdjust_2.1.0.tar.gz", repos=NULL, type="source")`。
+本地源码安装：`install.packages("Cohortune_2.1.0.tar.gz", repos=NULL, type="source")`。
 
-安装后，`system.file("examples", package="CrossDomainAdjust")` 是案例目录，
-`system.file("doc", package="CrossDomainAdjust")` 是中英文手册目录。
+安装后，`system.file("examples", package="Cohortune")` 是案例目录，
+`system.file("doc", package="Cohortune")` 是中英文手册目录。
 长期复现时除了包版本，还应记录 Git 提交号或源码压缩包校验值，避免默认分支更新后难以追溯。
 
 ## 3. 输入矩阵怎么整理
@@ -256,7 +256,7 @@ pooled 指标既包括同亚型内部的可比较对，也包括不同亚型之�
 diagnostic <- lambda_diagnostics(project_fit,tr$x,tr$domain)
 diagnostic$summary
 head(diagnostic$coordinates)
-source(system.file("examples","06_lambda_fixed_pca.R",package="CrossDomainAdjust"))
+source(system.file("examples","06_lambda_fixed_pca.R",package="Cohortune"))
 ```
 
 诊断函数先在 λ=0 的矩阵上做一次均值中心化 PCA，不额外做特征 Z-score；
@@ -278,12 +278,12 @@ source(system.file("examples","06_lambda_fixed_pca.R",package="CrossDomainAdjust
 每个案例都固定使用既有研究中的 60 基因集合。来源和处理说明保存在 extdata/README.md。
 
 ```r
-lung <- readRDS(system.file("extdata","lung_worked_data.rds",package="CrossDomainAdjust"))
+lung <- readRDS(system.file("extdata","lung_worked_data.rds",package="Cohortune"))
 dim(lung$train$x)
 table(lung$train$domain)
 head(lung$train$survival)
-source(system.file("examples","14_real_lung_survival.R",package="CrossDomainAdjust"))
-source(system.file("examples","15_real_glioma_survival.R",package="CrossDomainAdjust"))
+source(system.file("examples","14_real_lung_survival.R",package="Cohortune"))
+source(system.file("examples","15_real_glioma_survival.R",package="Cohortune"))
 ```
 
 这两个脚本比较原始表达和四种方法，拟合 Ridge Cox，并输出外部 pooled C-index。
@@ -312,7 +312,7 @@ prep <- project_fit
 z <- transform_cross_domain(prep,tr$x)
 model <- fit_model(z,tr$regression)
 bundle <- list(preprocessing=prep,model=model,genes=colnames(tr$x),
-               version=as.character(packageVersion("CrossDomainAdjust")))
+               version=as.character(packageVersion("Cohortune")))
 path <- tempfile(fileext=".rds")
 saveRDS(bundle,path)
 saved <- readRDS(path)
@@ -366,7 +366,7 @@ fit_domain_adjuster/adjust_features，以及保留兼容的投影函数名。
 ## 18. 一次运行全部案例
 
 ```r
-source(system.file("examples","run_all.R",package="CrossDomainAdjust"))
+source(system.file("examples","run_all.R",package="Cohortune"))
 ```
 
 01 四方法；02 排序与缩放；03 配对筛选；04 已知域平移；05 单样本投影；

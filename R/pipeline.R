@@ -31,7 +31,7 @@ transform_cross_domain <- function(object, x, domain = NULL, lambda = NULL) {
 print.cross_domain_fit <- function(x, ...) {
   scaling <- if (is.null(x$scaler)) "none" else x$scaler$method
   version <- if (is.null(x$version)) "2.0" else x$version
-  cat("CrossDomainAdjust ", version, ": ", x$representation, " -> ",
+  cat("Cohortune ", version, ": ", x$representation, " -> ",
       scaling, " scaling -> ", x$correction, "\n", sep = "")
   cat(" Lambda:", paste(x$lambda, collapse = ", "), " Training samples:", x$training_samples, "\n")
   cat(" Output features:", length(x$adjuster$feature_names), "\n")

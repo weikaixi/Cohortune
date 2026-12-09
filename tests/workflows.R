@@ -1,4 +1,4 @@
-library(CrossDomainAdjust)
+library(Cohortune)
 near <- function(a, b) stopifnot(isTRUE(all.equal(a, b, tolerance = 1e-10)))
 set.seed(111)
 rng <- .Random.seed

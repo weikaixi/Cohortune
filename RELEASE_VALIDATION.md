@@ -1,4 +1,13 @@
-# CrossDomainAdjust 2.1.0 validation
+# Cohortune 2.1.0 validation
+
+Package-name validation, 2026-12-09:
+
+- Built and installed under the name `Cohortune` on Windows with R 4.6.1.
+- `R CMD check --no-manual --no-build-vignettes`: **Status: OK**.
+- All five test scripts and all 15 numbered examples passed.
+- Exported functions and fitted object classes are unchanged. The only change
+  within `R/` is the package name printed by the fitted-object print method.
+- This check validates the renamed package; it does not rerun the manuscript models.
 
 Local release validation, 2026-09-24:
 

@@ -1,6 +1,6 @@
-Package: CrossDomainAdjust
+Package: Cohortune
 Type: Package
-Title: Trainable Feature Encoding and Partial Cross-Domain Adjustment
+Title: Feature Encoding and Partial Adjustment for Cross-Cohort Prediction
 Version: 2.1.0
 Authors@R: person(given = "Weikaixin", family = "Kong", role = c("aut", "cre"), email = "weikaixin.kong@aalto.fi")
 Description: Fits reusable raw, within-sample rank, or binary gene-pair
@@ -15,6 +15,6 @@ Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports: stats, utils
 Suggests: survival
-URL: https://github.com/weikaixi/CrossDomainAdjust
-BugReports: https://github.com/weikaixi/CrossDomainAdjust/issues
+URL: https://github.com/weikaixi/Cohortune
+BugReports: https://github.com/weikaixi/Cohortune/issues
 NeedsCompilation: no

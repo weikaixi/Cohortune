@@ -1,4 +1,4 @@
-library(CrossDomainAdjust)
+library(Cohortune)
 d <- simulate_domain_data(p = 8, seed = 42)
 tr <- d$train; te <- d$test
 fit_ridge <- function(x, y) {

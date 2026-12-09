@@ -19,9 +19,9 @@ jobs:
       - name: Build and check
         run: |
           R CMD build . --no-build-vignettes
-          R CMD check --no-manual --no-build-vignettes CrossDomainAdjust_*.tar.gz
-          grep -q 'Status: OK' CrossDomainAdjust.Rcheck/00check.log
+          R CMD check --no-manual --no-build-vignettes Cohortune_*.tar.gz
+          grep -q 'Status: OK' Cohortune.Rcheck/00check.log
       - name: Install and run all 15 examples
         run: |
-          R CMD INSTALL --library="$R_LIBS_USER" CrossDomainAdjust_*.tar.gz
-          Rscript -e 'source(system.file("examples", "run_all.R", package="CrossDomainAdjust"))'
+          R CMD INSTALL --library="$R_LIBS_USER" Cohortune_*.tar.gz
+          Rscript -e 'source(system.file("examples", "run_all.R", package="Cohortune"))'

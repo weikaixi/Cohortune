@@ -1,4 +1,4 @@
-# CrossDomainAdjust 2.1.0 — detailed user guide
+# Cohortune 2.1.0 — detailed user guide
 
 ## Contents
 
@@ -22,7 +22,7 @@
 
 ## 1. Purpose and scope
 
-CrossDomainAdjust fits reusable transformations for cross-domain prediction. Four presets
+Cohortune fits reusable transformations for cross-domain prediction. Four presets
 represent the workflows used in the associated lung and glioma analyses.
 The package can also process other finite numeric feature matrices; gene-expression
 terminology is used because it is the motivating application.
@@ -41,20 +41,20 @@ prediction algorithm are supplied by the analyst as reproducible, training-only 
 
 ```r
 install.packages("remotes")
-remotes::install_github("weikaixi/CrossDomainAdjust", upgrade="never")
-library(CrossDomainAdjust)
-packageVersion("CrossDomainAdjust")
-help(package="CrossDomainAdjust")
+remotes::install_github("weikaixi/Cohortune", upgrade="never")
+library(Cohortune)
+packageVersion("Cohortune")
+help(package="Cohortune")
 ```
 
 The package requires R >= 4.1.0. Core dependencies are bundled with R. Install `survival`
 if your installation does not already include it: `install.packages("survival")`.
 There is no compiled code. A local source archive can be installed with
-`install.packages("CrossDomainAdjust_2.1.0.tar.gz", repos=NULL, type="source")`.
+`install.packages("Cohortune_2.1.0.tar.gz", repos=NULL, type="source")`.
 
-After installation, `system.file("examples", package="CrossDomainAdjust")` contains
-15 numbered scripts and `run_all.R`; `system.file("doc", package="CrossDomainAdjust")`
-contains the two guides. `system.file("extdata", package="CrossDomainAdjust")`
+After installation, `system.file("examples", package="Cohortune")` contains
+15 numbered scripts and `run_all.R`; `system.file("doc", package="Cohortune")`
+contains the two guides. `system.file("extdata", package="Cohortune")`
 contains the two real worked-data files and their provenance.
 
 For long-term reproducibility, record the package version and Git commit or archive
@@ -348,7 +348,7 @@ distance divided by sqrt(feature count).
 diag <- lambda_diagnostics(projection_fit, d$train$x, d$train$domain)
 diag$summary
 head(diag$coordinates)
-source(system.file("examples","06_lambda_fixed_pca.R",package="CrossDomainAdjust"))
+source(system.file("examples","06_lambda_fixed_pca.R",package="Cohortune"))
 ```
 
 At full mean-based adjustment of the fitting data, centroid R-squared reaches zero as the
@@ -364,13 +364,13 @@ training samples (LUAD/LUSC) and 110 GSE3141 samples. Glioma has 664 TCGA traini
 workflow. Sources and processing provenance are in `extdata/README.md`.
 
 ```r
-lung <- readRDS(system.file("extdata","lung_worked_data.rds",package="CrossDomainAdjust"))
+lung <- readRDS(system.file("extdata","lung_worked_data.rds",package="Cohortune"))
 names(lung)
 dim(lung$train$x)
 table(lung$train$domain)
 head(lung$train$survival)
-source(system.file("examples","14_real_lung_survival.R",package="CrossDomainAdjust"))
-source(system.file("examples","15_real_glioma_survival.R",package="CrossDomainAdjust"))
+source(system.file("examples","14_real_lung_survival.R",package="Cohortune"))
+source(system.file("examples","15_real_glioma_survival.R",package="Cohortune"))
 ```
 
 Both scripts compare unadjusted input with the four methods, apply the same training-only
@@ -402,7 +402,7 @@ prep <- projection_fit
 z <- transform_cross_domain(prep, d$train$x)
 model <- fit_model(z, d$train$regression)
 bundle <- list(preprocessing=prep, model=model, genes=colnames(d$train$x),
-               package_version=as.character(packageVersion("CrossDomainAdjust")))
+               package_version=as.character(packageVersion("Cohortune")))
 file <- tempfile(fileext=".rds")
 saveRDS(bundle, file)
 restored <- readRDS(file)
@@ -459,7 +459,7 @@ Historical archives are kept to reproduce older analyses.
 Run all numbered scripts with:
 
 ```r
-source(system.file("examples","run_all.R",package="CrossDomainAdjust"))
+source(system.file("examples","run_all.R",package="Cohortune"))
 ```
 
 01 four methods; 02 rank/scaling; 03 pair screening; 04 known-domain centering;

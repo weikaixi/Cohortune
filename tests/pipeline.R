@@ -1,4 +1,4 @@
-library(CrossDomainAdjust)
+library(Cohortune)
 
 near <- function(a, b, tolerance = 1e-10) {
   stopifnot(isTRUE(all.equal(as.numeric(a), as.numeric(b), tolerance = tolerance)))

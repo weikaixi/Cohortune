@@ -1,5 +1,5 @@
-library(CrossDomainAdjust)
-folder <- system.file("examples", package = "CrossDomainAdjust")
+library(Cohortune)
+folder <- system.file("examples", package = "Cohortune")
 files <- list.files(folder, pattern = "^[0-9][0-9]_.*[.]R$", full.names = TRUE)
 stopifnot(length(files) == 15L)
 for (file in files) {

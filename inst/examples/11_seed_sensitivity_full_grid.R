@@ -1,4 +1,4 @@
-library(CrossDomainAdjust)
+library(Cohortune)
 d <- simulate_domain_data(p = 8, seed = 42)
 tr <- d$train; te <- d$test
 fit_ridge <- function(x, y) {
@@ -24,4 +24,4 @@ full_grid <- do.call(rbind, records); selected <- do.call(rbind, chosen)
 print(selected)
 stopifnot(nrow(full_grid) == 36, nrow(selected) == 6)
 # Retain endpoint and interior results alike; seed searching is exploratory.
-utils::write.csv(full_grid, file.path(tempdir(), "CrossDomainAdjust_all_seeds.csv"), row.names = FALSE)
+utils::write.csv(full_grid, file.path(tempdir(), "Cohortune_all_seeds.csv"), row.names = FALSE)

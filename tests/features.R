@@ -1,4 +1,4 @@
-library(CrossDomainAdjust)
+library(Cohortune)
 
 expect_error <- function(expr, pattern) {
   caught <- tryCatch({ force(expr); NULL }, error = identity)

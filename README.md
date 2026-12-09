@@ -1,4 +1,4 @@
-# CrossDomainAdjust
+# Cohortune
 
 **Reusable feature encoding and partial cross-domain adjustment in R — version 2.1.0.**
 
@@ -6,7 +6,7 @@
 [中文完整手册](inst/doc/USER_GUIDE_zh.md) · [15 runnable examples](inst/examples) ·
 [Data provenance](inst/extdata/README.md) · [Release validation](RELEASE_VALIDATION.md)
 
-CrossDomainAdjust learns preprocessing on training samples and applies the same frozen
+Cohortune learns preprocessing on training samples and applies the same frozen
 transformation to a new cohort or an individual sample. It provides four convenient
 methods for cross-domain modeling, plus a lower-level composable API. Domain differences
 are treated as partly biological: cancer type and genetic background can
@@ -30,21 +30,21 @@ needed for this package. Survival examples use the recommended package `survival
 
 ```r
 install.packages("remotes")
-remotes::install_github("weikaixi/CrossDomainAdjust", upgrade = "never")
-library(CrossDomainAdjust)
-packageVersion("CrossDomainAdjust")
+remotes::install_github("weikaixi/Cohortune", upgrade = "never")
+library(Cohortune)
+packageVersion("Cohortune")
 ```
 
 For an archived source tarball:
 
 ```r
-install.packages("CrossDomainAdjust_2.1.0.tar.gz", repos = NULL, type = "source")
+install.packages("Cohortune_2.1.0.tar.gz", repos = NULL, type = "source")
 ```
 
 ## A complete first example
 
 ```r
-library(CrossDomainAdjust)
+library(Cohortune)
 dat <- simulate_domain_data(p = 8, seed = 42)
 train <- dat$train
 test <- dat$test
@@ -106,9 +106,9 @@ folds by `tune_cross_domain()`, over the complete grid and every seed.
 | 15 | Real glioma data | TCGA LGG/GBM → GSE43378 survival workflow |
 
 ```r
-source(system.file("examples", "01_four_methods.R", package = "CrossDomainAdjust"))
-source(system.file("examples", "14_real_lung_survival.R", package = "CrossDomainAdjust"))
-source(system.file("examples", "run_all.R", package = "CrossDomainAdjust"))
+source(system.file("examples", "01_four_methods.R", package = "Cohortune"))
+source(system.file("examples", "14_real_lung_survival.R", package = "Cohortune"))
+source(system.file("examples", "run_all.R", package = "Cohortune"))
 ```
 
 The first thirteen examples use explicitly synthetic educational data. The two real
@@ -131,7 +131,7 @@ fold-local tuning, memory limits, realistic data preparation, error handling and
 ## Citation and license
 
 ```r
-citation("CrossDomainAdjust")
+citation("Cohortune")
 ```
 
 MIT software license. Worked data from public sources are documented, with links to the

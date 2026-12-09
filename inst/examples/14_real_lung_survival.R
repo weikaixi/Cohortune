@@ -1,4 +1,4 @@
-library(CrossDomainAdjust)
+library(Cohortune)
 
 if (!requireNamespace("survival", quietly = TRUE)) stop("Install the suggested package survival.")
 library(survival)
@@ -17,7 +17,7 @@ cindex <- function(y, prediction, domain) {
 
 # Public-source, frozen 60-gene worked data. These examples do not reselect genes.
 # Fixed illustrative strengths and penalty: NOT a reproduction of paper estimates.
-d <- readRDS(system.file("extdata", "lung_worked_data.rds", package = "CrossDomainAdjust"))
+d <- readRDS(system.file("extdata", "lung_worked_data.rds", package = "Cohortune"))
 tr <- d$train; te <- d$test
 print(d$provenance)
 out <- list()
