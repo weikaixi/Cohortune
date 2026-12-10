@@ -5,3 +5,5 @@
 ^RELEASE_VALIDATION\.md$
 ^LICENSE\.md$
 ^\.ci-library$
+^manuscript-results$
+^\.gitattributes$

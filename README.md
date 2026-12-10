@@ -128,6 +128,13 @@ fixed tuning settings, and run end to end on public cohorts.
 The [full guide](inst/doc/USER_GUIDE.md) documents formulas, every important parameter,
 fold-local tuning, memory limits, realistic data preparation, error handling and deployment.
 
+## Manuscript results and figures
+
+The [manuscript results directory](manuscript-results) provides the complete
+130-row external result table, both final 60-gene panels, numerical source
+tables and editable vector figure files. It documents the scope of these
+materials separately from the package's worked examples.
+
 ## Citation and license
 
 ```r

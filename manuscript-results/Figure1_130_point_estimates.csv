@@ -1,0 +1,131 @@
+﻿case,cohort,method,n,events,pooled_cindex,method_label,highest_observed_point_estimate,analysis_origin
+lung,GSE3141,Raw,110,58,0.578542217945634,Raw,False,Original frozen result; unchanged
+lung,GSE3141,Rank_z,110,58,0.617753187394756,Rank + Z,True,Original frozen result; unchanged
+lung,GSE3141,Pair_z,110,58,0.495549675246572,Pair + Z,False,Original frozen result; unchanged
+lung,GSE3141,Raw_center,110,58,0.580947798893433,Raw + center,False,Original frozen result; unchanged
+lung,GSE3141,Raw_project,110,58,0.578542217945634,Raw + projection,False,Original frozen result; unchanged
+lung,GSE3141,Limma_full,110,58,0.583593937936012,Limma (frozen),False,Original frozen result; unchanged
+lung,GSE3141,ComBat_frozen,110,58,0.575174404618715,ComBat (frozen),False,Original frozen result; unchanged
+lung,GSE3141,Frozen_quantile,110,58,0.598267981717585,Ref. quantile,False,Original frozen result; unchanged
+lung,GSE3141,CORAL_frozen_histology,110,58,0.532114505653115,CORAL (frozen),False,Original frozen result; unchanged
+lung,GSE42127,Raw,173,61,0.580796987762786,Raw,False,Original frozen result; unchanged
+lung,GSE42127,Rank_z,173,61,0.613429557577659,Rank + Z,True,Original frozen result; unchanged
+lung,GSE42127,Pair_z,173,61,0.518042045811108,Pair + Z,False,Original frozen result; unchanged
+lung,GSE42127,Raw_center,173,61,0.57232507059931,Raw + center,False,Original frozen result; unchanged
+lung,GSE42127,Raw_project,173,61,0.580483213053028,Raw + projection,False,Original frozen result; unchanged
+lung,GSE42127,Limma_full,173,61,0.571069971760276,Limma (frozen),False,Original frozen result; unchanged
+lung,GSE42127,ComBat_frozen,173,61,0.572011295889551,ComBat (frozen),False,Original frozen result; unchanged
+lung,GSE42127,Frozen_quantile,173,61,0.584562284279887,Ref. quantile,False,Original frozen result; unchanged
+lung,GSE42127,CORAL_frozen_histology,173,61,0.564166928145591,CORAL (frozen),False,Original frozen result; unchanged
+lung,GSE72094,Raw,398,113,0.653335540473432,Raw,False,Original frozen result; unchanged
+lung,GSE72094,Rank_z,398,113,0.680814434696242,Rank + Z,True,Original frozen result; unchanged
+lung,GSE72094,Pair_z,398,113,0.61824201291177,Pair + Z,False,Original frozen result; unchanged
+lung,GSE72094,Raw_center,398,113,0.65058765105115,Raw + center,False,Original frozen result; unchanged
+lung,GSE72094,Raw_project,398,113,0.653302433371958,Raw + projection,False,Original frozen result; unchanged
+lung,GSE72094,Limma_full,398,113,0.647243833802351,Limma (frozen),False,Original frozen result; unchanged
+lung,GSE72094,ComBat_frozen,398,113,0.653236219169012,ComBat (frozen),False,Original frozen result; unchanged
+lung,GSE72094,Frozen_quantile,398,113,0.667935772223142,Ref. quantile,False,Original frozen result; unchanged
+lung,GSE72094,CORAL_frozen_histology,398,113,0.637841416983943,CORAL (frozen),False,Original frozen result; unchanged
+lung,GSE81089,Raw,174,77,0.626651043885812,Raw,False,Original frozen result; unchanged
+lung,GSE81089,Rank_z,174,77,0.601299531316574,Rank + Z,False,Original frozen result; unchanged
+lung,GSE81089,Pair_z,174,77,0.59927567106945,Pair + Z,False,Original frozen result; unchanged
+lung,GSE81089,Raw_center,174,77,0.630805283340435,Raw + center,True,Original frozen result; unchanged
+lung,GSE81089,Raw_project,174,77,0.626757562846187,Raw + projection,False,Original frozen result; unchanged
+lung,GSE81089,Limma_full,174,77,0.630166169578185,Limma (frozen),False,Original frozen result; unchanged
+lung,GSE81089,ComBat_frozen,174,77,0.627609714529186,ComBat (frozen),False,Original frozen result; unchanged
+lung,GSE81089,Frozen_quantile,174,77,0.588517256071581,Ref. quantile,False,Original frozen result; unchanged
+lung,GSE81089,CORAL_frozen_histology,174,77,0.621644652748189,CORAL (frozen),False,Original frozen result; unchanged
+lung,GSE73403,Raw,69,28,0.546122448979592,Raw,False,Original frozen result; unchanged
+lung,GSE73403,Rank_z,69,28,0.616326530612245,Rank + Z,True,Original frozen result; unchanged
+lung,GSE73403,Pair_z,69,28,0.579591836734694,Pair + Z,False,Original frozen result; unchanged
+lung,GSE73403,Raw_center,69,28,0.537142857142857,Raw + center,False,Original frozen result; unchanged
+lung,GSE73403,Raw_project,69,28,0.546122448979592,Raw + projection,False,Original frozen result; unchanged
+lung,GSE73403,Limma_full,69,28,0.541224489795918,Limma (frozen),False,Original frozen result; unchanged
+lung,GSE73403,ComBat_frozen,69,28,0.549387755102041,ComBat (frozen),False,Original frozen result; unchanged
+lung,GSE73403,Frozen_quantile,69,28,0.595918367346939,Ref. quantile,False,Original frozen result; unchanged
+lung,GSE73403,CORAL_frozen_histology,69,28,0.53469387755102,CORAL (frozen),False,Original frozen result; unchanged
+lung,GSE13213,Raw,117,49,0.545790080738178,Raw,False,Original frozen result; unchanged
+lung,GSE13213,Rank_z,117,49,0.612687427912341,Rank + Z,True,Original frozen result; unchanged
+lung,GSE13213,Pair_z,117,49,0.530103806228374,Pair + Z,False,Original frozen result; unchanged
+lung,GSE13213,Raw_center,117,49,0.541176470588235,Raw + center,False,Original frozen result; unchanged
+lung,GSE13213,Raw_project,117,49,0.545790080738178,Raw + projection,False,Original frozen result; unchanged
+lung,GSE13213,Limma_full,117,49,0.539792387543253,Limma (frozen),False,Original frozen result; unchanged
+lung,GSE13213,ComBat_frozen,117,49,0.545098039215686,ComBat (frozen),False,Original frozen result; unchanged
+lung,GSE13213,Frozen_quantile,117,49,0.58961937716263,Ref. quantile,False,Original frozen result; unchanged
+lung,GSE13213,CORAL_frozen_histology,117,49,0.520415224913495,CORAL (frozen),False,Original frozen result; unchanged
+lung,GSE31547,Raw,27,9,0.640449438202247,Raw,False,Original frozen result; unchanged
+lung,GSE31547,Rank_z,27,9,0.685393258426966,Rank + Z,True,Original frozen result; unchanged
+lung,GSE31547,Pair_z,27,9,0.679775280898876,Pair + Z,False,Original frozen result; unchanged
+lung,GSE31547,Raw_center,27,9,0.646067415730337,Raw + center,False,Original frozen result; unchanged
+lung,GSE31547,Raw_project,27,9,0.640449438202247,Raw + projection,False,Original frozen result; unchanged
+lung,GSE31547,Limma_full,27,9,0.646067415730337,Limma (frozen),False,Original frozen result; unchanged
+lung,GSE31547,ComBat_frozen,27,9,0.668539325842697,ComBat (frozen),False,Original frozen result; unchanged
+lung,GSE31547,Frozen_quantile,27,9,0.679775280898876,Ref. quantile,False,Original frozen result; unchanged
+lung,GSE31547,CORAL_frozen_histology,27,9,0.640449438202247,CORAL (frozen),False,Original frozen result; unchanged
+lung,GSE31210,Raw,204,30,0.599626400996264,Raw,False,Original frozen result; unchanged
+lung,GSE31210,Rank_z,204,30,0.595060190950602,Rank + Z,False,Original frozen result; unchanged
+lung,GSE31210,Pair_z,204,30,0.538397675383977,Pair + Z,False,Original frozen result; unchanged
+lung,GSE31210,Raw_center,204,30,0.598588625985886,Raw + center,False,Original frozen result; unchanged
+lung,GSE31210,Raw_project,204,30,0.599211290992113,Raw + projection,False,Original frozen result; unchanged
+lung,GSE31210,Limma_full,204,30,0.597550850975509,Limma (frozen),False,Original frozen result; unchanged
+lung,GSE31210,ComBat_frozen,204,30,0.601079286010793,ComBat (frozen),False,Original frozen result; unchanged
+lung,GSE31210,Frozen_quantile,204,30,0.573474470734745,Ref. quantile,False,Original frozen result; unchanged
+lung,GSE31210,CORAL_frozen_histology,204,30,0.591116645911167,CORAL (frozen),False,Original frozen result; unchanged
+glioma,GSE16011,Raw,254,236,0.720571847040469,Raw,False,Original frozen result; unchanged
+glioma,GSE16011,Rank_z,254,236,0.710351195593339,Rank + Z,False,Original frozen result; unchanged
+glioma,GSE16011,Pair_z,254,236,0.712166077626007,Pair + Z,False,Original frozen result; unchanged
+glioma,GSE16011,Raw_center,254,236,0.710860636163912,Raw + center,False,Original frozen result; unchanged
+glioma,GSE16011,Raw_project,254,236,0.720794727290095,Raw + projection,True,Original frozen result; unchanged
+glioma,GSE16011,Limma_full,254,236,0.541758206769192,Limma (frozen),False,Original frozen result; unchanged
+glioma,GSE16011,ComBat_frozen,254,236,0.558824465883402,ComBat (frozen),False,Original frozen result; unchanged
+glioma,GSE16011,Frozen_quantile,254,236,0.718406724615532,Ref. quantile,False,Original frozen result; unchanged
+glioma,GSE16011,CORAL_frozen_histology,254,236,0.69446301779858,CORAL (frozen),False,Original frozen result; unchanged
+glioma,GSE43378,Raw,50,42,0.736087689713322,Raw,False,Original frozen result; unchanged
+glioma,GSE43378,Rank_z,50,42,0.708263069139966,Rank + Z,False,Original frozen result; unchanged
+glioma,GSE43378,Pair_z,50,42,0.701517706576729,Pair + Z,False,Original frozen result; unchanged
+glioma,GSE43378,Raw_center,50,42,0.698988195615514,Raw + center,False,Original frozen result; unchanged
+glioma,GSE43378,Raw_project,50,42,0.74283305227656,Raw + projection,True,Original frozen result; unchanged
+glioma,GSE43378,Limma_full,50,42,0.513490725126476,Limma (frozen),False,Original frozen result; unchanged
+glioma,GSE43378,ComBat_frozen,50,42,0.456155143338954,ComBat (frozen),False,Original frozen result; unchanged
+glioma,GSE43378,Frozen_quantile,50,42,0.716694772344013,Ref. quantile,False,Original frozen result; unchanged
+glioma,GSE43378,CORAL_frozen_histology,50,42,0.557335581787521,CORAL (frozen),False,Original frozen result; unchanged
+glioma,GSE83300,Raw,50,39,0.558931860036832,Raw,False,Original frozen result; unchanged
+glioma,GSE83300,Rank_z,50,39,0.5902394106814,Rank + Z,False,Original frozen result; unchanged
+glioma,GSE83300,Pair_z,50,39,0.591160220994475,Pair + Z,True,Original frozen result; unchanged
+glioma,GSE83300,Raw_center,50,39,0.564456721915285,Raw + center,False,Original frozen result; unchanged
+glioma,GSE83300,Raw_project,50,39,0.557090239410681,Raw + projection,False,Original frozen result; unchanged
+glioma,GSE83300,Limma_full,50,39,0.519337016574586,Limma (frozen),False,Original frozen result; unchanged
+glioma,GSE83300,ComBat_frozen,50,39,0.515653775322284,ComBat (frozen),False,Original frozen result; unchanged
+glioma,GSE83300,Frozen_quantile,50,39,0.586556169429098,Ref. quantile,False,Original frozen result; unchanged
+glioma,GSE83300,CORAL_frozen_histology,50,39,0.561694290976059,CORAL (frozen),False,Original frozen result; unchanged
+glioma,GSE74187,Raw,59,45,0.609210526315789,Raw,False,Original frozen result; unchanged
+glioma,GSE74187,Rank_z,59,45,0.613815789473684,Rank + Z,False,Original frozen result; unchanged
+glioma,GSE74187,Pair_z,59,45,0.564473684210526,Pair + Z,False,Original frozen result; unchanged
+glioma,GSE74187,Raw_center,59,45,0.599342105263158,Raw + center,False,Original frozen result; unchanged
+glioma,GSE74187,Raw_project,59,45,0.616447368421053,Raw + projection,True,Original frozen result; unchanged
+glioma,GSE74187,Limma_full,59,45,0.606578947368421,Limma (frozen),False,Original frozen result; unchanged
+glioma,GSE74187,ComBat_frozen,59,45,0.609210526315789,ComBat (frozen),False,Original frozen result; unchanged
+glioma,GSE74187,Frozen_quantile,59,45,0.614473684210526,Ref. quantile,False,Original frozen result; unchanged
+glioma,GSE74187,CORAL_frozen_histology,59,45,0.598026315789474,CORAL (frozen),False,Original frozen result; unchanged
+glioma,E_TABM_898,Raw,52,43,0.586068855084067,Raw,False,Original frozen result; unchanged
+glioma,E_TABM_898,Rank_z,52,43,0.621297037630104,Rank + Z,False,Original frozen result; unchanged
+glioma,E_TABM_898,Pair_z,52,43,0.642113690952762,Pair + Z,True,Original frozen result; unchanged
+glioma,E_TABM_898,Raw_center,52,43,0.598078462770216,Raw + center,False,Original frozen result; unchanged
+glioma,E_TABM_898,Raw_project,52,43,0.590072057646117,Raw + projection,False,Original frozen result; unchanged
+glioma,E_TABM_898,Limma_full,52,43,0.598078462770216,Limma (frozen),False,Original frozen result; unchanged
+glioma,E_TABM_898,ComBat_frozen,52,43,0.595676541232986,ComBat (frozen),False,Original frozen result; unchanged
+glioma,E_TABM_898,Frozen_quantile,52,43,0.592473979183347,Ref. quantile,False,Original frozen result; unchanged
+glioma,E_TABM_898,CORAL_frozen_histology,52,43,0.570056044835869,CORAL (frozen),False,Original frozen result; unchanged
+lung,GSE3141,fSVA_exact,110,58,0.582631705556892,fSVA,False,New fSVA computation 2026-11-29
+lung,GSE42127,fSVA_exact,173,61,0.586601819893317,fSVA,False,New fSVA computation 2026-11-29
+lung,GSE72094,fSVA_exact,398,113,0.656977321635491,fSVA,False,New fSVA computation 2026-11-29
+lung,GSE81089,fSVA_exact,174,77,0.626224968044312,fSVA,False,New fSVA computation 2026-11-29
+lung,GSE73403,fSVA_exact,69,28,0.539591836734694,fSVA,False,New fSVA computation 2026-11-29
+lung,GSE13213,fSVA_exact,117,49,0.548558246828143,fSVA,False,New fSVA computation 2026-11-29
+lung,GSE31547,fSVA_exact,27,9,0.640449438202247,fSVA,False,New fSVA computation 2026-11-29
+lung,GSE31210,fSVA_exact,204,30,0.606268161062682,fSVA,True,New fSVA computation 2026-11-29
+glioma,GSE16011,fSVA_exact,254,236,0.719584805934983,fSVA,False,New fSVA computation 2026-11-29
+glioma,GSE43378,fSVA_exact,50,42,0.736930860033727,fSVA,False,New fSVA computation 2026-11-29
+glioma,GSE83300,fSVA_exact,50,39,0.562615101289135,fSVA,False,New fSVA computation 2026-11-29
+glioma,GSE74187,fSVA_exact,59,45,0.607894736842105,fSVA,False,New fSVA computation 2026-11-29
+glioma,E_TABM_898,fSVA_exact,52,43,0.590072057646117,fSVA,False,New fSVA computation 2026-11-29

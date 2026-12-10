@@ -1,0 +1,9 @@
+﻿application,gene_pairs,mean_cv_macro_Cindex,source
+lung,32,0.5532,"Author-provided summary, 2026-12-03"
+lung,64,0.5423,"Author-provided summary, 2026-12-03"
+lung,128,0.561240226651675,Archived three-fold CV result
+lung,256,0.5501,"Author correction, 2026-12-09"
+glioma,32,0.6489,"Author-provided summary, 2026-12-03"
+glioma,64,0.6522,"Author-provided summary, 2026-12-03"
+glioma,128,0.677095010316447,Archived three-fold CV result
+glioma,256,0.6598,"Author-provided summary, 2026-12-03"

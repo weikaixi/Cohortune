@@ -1,0 +1,9 @@
+application,workflow,lambda,mean_cv_macro_cindex
+lung,Rank + Z,,0.5733
+lung,Pair + Z,,0.5612
+lung,Raw + center,0.8,0.5537
+lung,Raw + projection,0.6,0.5533
+glioma,Rank + Z,,0.6723
+glioma,Pair + Z,,0.6771
+glioma,Raw + center,0.2,0.684633
+glioma,Raw + projection,0.8,0.690075363563348
