@@ -73,6 +73,6 @@ source(system.file("examples", "run_all.R", package="Cohortune"))
 0、0.2、0.4、0.6、0.8、1 全部参与选择。
 完整公式、参数解释、真实数据准备、调参细节、常见错误与部署步骤见[中文手册](inst/doc/USER_GUIDE_zh.md)。
 
-## 论文结果与图源
+## 论文结果与数据
 
-[manuscript-results](manuscript-results) 提供完整的130条外部队列结果、两个最终60基因面板、数值源表和SVG矢量图源。该目录是论文结果与图源集合，不是全部原始数据或冻结模型归档；其内容与R包的示例数据分别说明。
+[manuscript-results](manuscript-results) 提供完整的130条外部队列结果、两个最终60基因面板、数值源表。该目录是论文结果与数据集合，不是全部原始数据或冻结模型归档；其内容与R包的示例数据分别说明。

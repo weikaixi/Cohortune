@@ -1,6 +1,6 @@
-# Manuscript results and figure sources
+# Manuscript results and numerical source tables
 
-This directory contains the numerical results and figure sources for
+This directory contains the numerical results and source tables for
 **Cohortune: An R package for feature encoding and partial adjustment in cross-cohort prediction**.
 
 ## Contents
@@ -16,7 +16,6 @@ This directory contains the numerical results and figure sources for
 | [FigureS9_source_data.csv](FigureS9_source_data.csv) and [FigureS9_histology_specific_results.csv](FigureS9_histology_specific_results.csv) | Pooled and within-histology results in mixed-histology cohorts. |
 | [FigureS11_source_data.csv](FigureS11_source_data.csv) | Feature-standardization sensitivity analysis. |
 | [ROC](ROC) | Time-dependent ROC coordinates and horizon-specific AUC summaries. |
-| [Figures](Figures) | Editable SVG sources for Figures 1–2 and S1–S11. |
 | [SHA256SUMS.csv](SHA256SUMS.csv) | SHA-256 checksums for the files in this directory. |
 
 ## Interpretation and scope
@@ -35,7 +34,7 @@ directory. The original study used the 2.0.1 transformation core. The public
 package and its examples are version 2.1.0; the examples do not reproduce every
 frozen manuscript model.
 
-This directory is a result-and-figure source collection. It is not a complete
+This directory contains results and numerical source tables. It is not a complete
 raw-data, model-object or analysis-code archive. Public-source worked examples
 and their data provenance are documented in
 [inst/extdata/README.md](../inst/extdata/README.md).
