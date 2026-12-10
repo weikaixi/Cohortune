@@ -29,6 +29,8 @@ intervals. Bootstrap replicates are not included here.
 The source tables preserve the available numerical precision. Figure S2 uses
 the confirmed lung 256-pair score of 0.5501. Figure S4 uses the confirmed glioma
 center-translation profile, whose maximum is 0.684633 at lambda = 0.2.
+Both glioma correction profiles have an unadjusted score of 0.684132 at
+lambda = 0, using the confirmed study summary for that point.
 These are supplied study summaries; no models were rerun when assembling this
 directory. The original study used the 2.0.1 transformation core. The public
 package and its examples are version 2.1.0; the examples do not reproduce every
